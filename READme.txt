@@ -316,8 +316,8 @@ For this scale of app, **Provider** is the right tool. A production app with com
 
 **Your Name**
 
-- GitHub: [@your-username](https://github.com/sanaullahbsit894-spec/State_Management_with_Provider)
-- LinkedIn: [your-linkedin](www.linkedin.com/in/sanaullah-ishtiaq-2217382a1)
+- GitHub: [@your-username](https://github.com/NomanIshtiaq/state-management.git)
+- LinkedIn: [your-linkedin](www.linkedin.com/in/noman-ishtiaq-1804ab380)
 
 ---
 
